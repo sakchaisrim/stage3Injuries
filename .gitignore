@@ -1,0 +1,28 @@
+# Wound images and the original paper must never leave this machine
+ภาพแผลกดทับ/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+!results/figures/*.png
+# contact sheets contain wound images
+reports/contact_sheets/
+
+*.pt
+*.pth
+__pycache__/
+.pytest_cache/
+.venv/
+*.log
+
+# Only source code is published; drafts, data and results stay local
+*.tif
+paper/
+data/
+results/
+reports/
+logs/
+weights/
+CLAUDE.md
+EXPERIMENT_PLAN.md
+PROGRESS.md
